@@ -17,8 +17,6 @@ public class CategoriesController
     private CategoryService categoryService;
     private ProductService productService;
 
-
-    @org.springframework.beans.factory.annotation.Autowired
     public CategoriesController(CategoryService categoryService, ProductService productService)
     {
         this.categoryService = categoryService;
