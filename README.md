@@ -15,9 +15,9 @@ The backend for an online store. Shoppers can browse and search products and kee
 ## How to run it
 
 1. Clone the repository and open it in IntelliJ.
-2. In MySQL Workbench, run the script for your store from the database folder.
-3. Check the database username and password in application.properties.
-4. Run the main application class. The API starts at http://localhost:8080.
+2. In MySQL Workbench, run database/create_database_easyshop.sql.
+3. Set the DB_PASSWORD environment variable to your MySQL password. In IntelliJ, open Run > Edit Configurations, select ECommerceApplication, and add DB_PASSWORD=your_password under Environment variables.
+4. Run ECommerceApplication. The API starts at http://localhost:8080.
 5. Open the store website, or send requests with Insomnia.
 
 ## Interesting code
@@ -26,8 +26,8 @@ The database only stores a user ID, product ID, and quantity for each cart row. 
 
 ```java
 public ShoppingCart getByUserId(int userId)
-{
-ShoppingCart cart = new ShoppingCart();
+    {
+        ShoppingCart cart = new ShoppingCart();
 
         for (CartItem row : shoppingCartRepository.findByUserId(userId))
         {
@@ -41,5 +41,10 @@ ShoppingCart cart = new ShoppingCart();
 ```
 
 ## Screenshots
-![CheckOutCart.png](images/CheckOutCart.png)
-![MinAndMaxPrice.png](images/MinAndMaxPrice.png)
+![CheckOutCart.png](images/check-out-cart.png)
+![MinAndMaxPrice.png](images/min-and-max-price.png)
+![set-up-tests.png](images/set-up-tests.png)
+![categories-tests.png](images/categories-tests.png)
+![bug-fixes-tests.png](images/bug-fixes-tests.png)
+![shopping-cart-tests.png](images/shopping-cart-tests.png)
+![user-profile-tests.png](images/user-profile-tests.png)
