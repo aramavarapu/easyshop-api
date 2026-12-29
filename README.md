@@ -11,6 +11,8 @@ The backend for an online store. Shoppers can browse and search products and kee
 - Logged-in users can see their cart, add products, change quantities, and empty it.
 - The cart is saved, so it is still there the next time you log in.
 - Status codes for requests that are not allowed or ask for something that does not exist.
+- Logged-in users can view and update their own profile.
+- Checkout with POST /orders turns the cart into an order, with one line item per product, then empties the cart.
 
 ## How to run it
 
@@ -48,3 +50,4 @@ public ShoppingCart getByUserId(int userId)
 ![bug-fixes-tests.png](images/bug-fixes-tests.png)
 ![shopping-cart-tests.png](images/shopping-cart-tests.png)
 ![user-profile-tests.png](images/user-profile-tests.png)
+![checkout-tests.png](images/checkout-tests.png)
