@@ -1,5 +1,7 @@
 package org.yearup.models;
+
 import jakarta.persistence.*;
+
 import java.math.BigDecimal;
 
 @Entity
