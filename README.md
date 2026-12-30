@@ -42,6 +42,15 @@ public ShoppingCart getByUserId(int userId)
     }
 ```
 
+## Future versions
+
+| Priority | Feature | What would change |
+|---|---|---|
+| 1 | Checkout button on the website | Have the website send POST /orders |
+| 2 | Order history | Add GET /orders for the logged-in user in the order controller and service |
+| 3 | Stock checks at checkout | Have OrderService check and lower each product's stock |
+| 4 | Product reviews | Add a reviews table with its own model, repository, service, and controller |
+
 ## Screenshots
 ![CheckOutCart.png](images/check-out-cart.png)
 ![MinAndMaxPrice.png](images/min-and-max-price.png)
