@@ -27,19 +27,18 @@ The backend for an online store. Shoppers can browse and search products and kee
 The database only stores a user ID, product ID, and quantity for each cart row. To show a full cart, the service looks up the product for each row and adds it to the cart.
 
 ```java
-public ShoppingCart getByUserId(int userId)
-    {
-        ShoppingCart cart = new ShoppingCart();
+public ShoppingCart getByUserId(int userId) {
+    ShoppingCart cart = new ShoppingCart();
 
-        for (CartItem row : shoppingCartRepository.findByUserId(userId))
-        {
-            ShoppingCartItem item = new ShoppingCartItem();
-            item.setProduct(productService.getById(row.getProductId()));
-            item.setQuantity(row.getQuantity());
-            cart.add(item);
-        }
-        return cart;
+    for (CartItem row : shoppingCartRepository.findByUserId(userId))
+    {
+        ShoppingCartItem item = new ShoppingCartItem();
+        item.setProduct(productService.getById(row.getProductId()));
+        item.setQuantity(row.getQuantity());
+        cart.add(item);
     }
+    return cart;
+}
 ```
 
 ## Future versions
